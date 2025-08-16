@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Tales of the Void"
-run/main_scene="res://scenes/meta/title.tscn"
+run/main_scene="res://inventory/TestScene.tscn"
 config/features=PackedStringArray("4.2", "Forward Plus")
 config/icon="res://sprites/icon.png"
 
@@ -24,6 +24,8 @@ Settings="*res://scenes/autoloads/settings.tscn"
 Audio="*res://scenes/autoloads/audio.tscn"
 DialogueManager="*res://addons/dialogue_manager/dialogue_manager.gd"
 GameManager="*res://scenes/autoloads/game_manager.tscn"
+InventoryManager="*res://inventory/scripts/InventoryManager.gd"
+CraftingManager="*res://inventory/scripts/CraftingManager.gd"
 
 [dialogue_manager]
 

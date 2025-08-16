@@ -1,0 +1,18 @@
+{
+  "stone_sword": {
+    "output": {
+      "item_id": "sword",
+      "quantity": 1
+    },
+    "ingredients": [
+      {
+        "item_id": "wood",
+        "quantity": 2
+      },
+      {
+        "item_id": "stone",
+        "quantity": 1
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "wood": {
+    "name": "Wood",
+    "description": "A sturdy piece of wood.",
+    "icon_path": "res://sprites/interactables/crate_closed.png",
+    "stackable": true,
+    "max_stack_size": 99
+  },
+  "stone": {
+    "name": "Stone",
+    "description": "A hard, grey stone.",
+    "icon_path": "res://sprites/items/orb.png",
+    "stackable": true,
+    "max_stack_size": 99
+  },
+  "sword": {
+    "name": "Stone Sword",
+    "description": "A simple sword made of wood and stone.",
+    "icon_path": "res://sprites/items/key.png",
+    "stackable": false,
+    "max_stack_size": 1
+  }
+}

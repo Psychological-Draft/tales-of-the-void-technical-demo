@@ -1,0 +1,34 @@
+[gd_scene load_steps=3 format=3 uid="uid://d1x2y3x4y5x6"]
+
+[ext_resource type="PackedScene" uid="uid://c1x2y3x4y5x6" path="res://inventory/scenes/InventoryUI.tscn" id="1_abcde"]
+[ext_resource type="Script" path="res://inventory/TestScene.gd" id="2_fghij"]
+
+[node name="TestScene" type="Node2D"]
+script = ExtResource("2_fghij")
+
+[node name="InventoryUI" parent="." instance=ExtResource("1_abcde")]
+
+[node name="CraftingPanel" type="Panel" parent="."]
+offset_left = 400.0
+offset_top = 50.0
+offset_right = 600.0
+offset_bottom = 150.0
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CraftingPanel"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Label" type="Label" parent="CraftingPanel/VBoxContainer"]
+layout_mode = 2
+text = "Crafting"
+horizontal_alignment = 1
+
+[node name="CraftButton" type="Button" parent="CraftingPanel/VBoxContainer"]
+layout_mode = 2
+text = "Craft Stone Sword"
